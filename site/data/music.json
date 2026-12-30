@@ -17,6 +17,10 @@
           "title": "AX1: Neon Soul",
           "place": "The prelude to Star Fall.",
           "note": "Agent Romanov prepares for the operation at Star Fall, a Dark Order facility for studying alternate dimensions.",
+          "cover": {
+            "src": "assets/music/neon-soul.jpg",
+            "alt": "AgentX1009 holds a glowing pistol beside a blue display that reads \"Agent X1009, Tanya Romanov\" above a neon red star"
+          },
           "url": "https://suno.com/album/42de22b5-6d18-4538-be6f-334690b31439",
           "songs": [
             {
@@ -66,6 +70,10 @@
           "title": "AX1: Star Fall",
           "place": "Inside the Star Fall facility, opening with the song Silent Step.",
           "note": "Agent Romanov, ready for her first mission. Will she survive to claim the title AgentX1009?",
+          "cover": {
+            "src": "assets/music/star-fall.jpg",
+            "alt": "AgentX1009 stands before a wall of fire beside her ID panel with a large red star"
+          },
           "url": "https://suno.com/album/a7299bec-7aac-447c-b83d-94e7703105a7",
           "songs": [
             {
@@ -167,6 +175,10 @@
           "id": "siberian-night-fall",
           "title": "AX1: Siberian Night Fall",
           "note": "AgentX1009 fights the Dark Order at Siberian Night Fall.",
+          "cover": {
+            "src": "assets/music/siberian-night-fall.jpg",
+            "alt": "AgentX1009 raises her pistol, a blue eye hologram over her other hand, beside an orange display with a red star"
+          },
           "url": "https://suno.com/album/1ef76867-ee75-4bba-8f14-993ed8143c60",
           "songs": [
             {
@@ -268,6 +280,10 @@
           "id": "neon-mirage",
           "title": "AX1: Neon Mirage",
           "note": "The Neon Mirage: a place beyond the veil, cities beyond the natural. What will AgentX1009 find?",
+          "cover": {
+            "src": "assets/music/neon-mirage.jpg",
+            "alt": "AgentX1009 holds a glowing pistol beside a pink display that reads \"Agent X1009, Neon Mirage\" above a neon red star"
+          },
           "url": "https://suno.com/album/b0a2f5a6-da7e-416c-bc2e-aed2e67c70b2",
           "songs": [
             {
@@ -370,6 +386,10 @@
           "title": "AX1: Lion's Breath",
           "place": "Near the end of her story.",
           "note": "This is where AgentX1009 takes her stand: a country from her heritage, where she fights a roaring lion, seeking whom he may devour.",
+          "cover": {
+            "src": "assets/music/lions-breath.jpg",
+            "alt": "AgentX1009 stands in front of a black lion in a purple lightning storm, beside an ID panel that reads \"Codename: Arctic Lioness\""
+          },
           "url": "https://suno.com/album/bfca202e-f1a3-40ae-9744-849b3e9afa40",
           "songs": [
             {

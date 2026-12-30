@@ -11,7 +11,7 @@
 
 ## More of AgentX1009's story
 
-- Cover art for Neon Soul, Star Fall, Siberian Night Fall, Neon Mirage and Lion's Breath.
+- More of her story, as new albums and chapters are ready.
 
 ## Later
 
