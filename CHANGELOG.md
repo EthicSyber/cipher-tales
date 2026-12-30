@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-30
+
+### Changed
+
+- The home page shows only the story cards. The albums are on each story's page and on Music.
+
 ## [0.3.3] - 2026-12-30
 
 ### Added

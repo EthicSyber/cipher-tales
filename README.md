@@ -6,7 +6,7 @@ The home for my stories and the music they grow from. Each story is another pers
 
 | Page | What it holds |
 | --- | --- |
-| Stories (home) | Every story, and the albums |
+| Stories (home) | A card for every story |
 | AgentX1009 | Her albums in story order |
 | Talon Shell | Her seven albums and DED-HACK |
 | Music | Every album, with players |

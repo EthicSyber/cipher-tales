@@ -1,4 +1,4 @@
-import "./shell.js?v=0.3.3";
+import "./shell.js?v=0.3.4";
 
 // The line under the title is a real Caesar cipher (each letter moved three
 // places). The page holds the plain line, so it reads fine without JavaScript;
