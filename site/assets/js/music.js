@@ -1,4 +1,4 @@
-import "./shell.js?v=0.1.1";
+import "./shell.js?v=0.2.0";
 
 // Builds a player card per song from data/music.json. Each player is a
 // suno.com embed in a frame (the only other origin this site allows, on this
@@ -214,6 +214,10 @@ function albumBlock(album, open) {
     thumb.height = 48;
     thumb.loading = "lazy";
     summary.append(thumb);
+  } else {
+    const blank = el("span", "cover-blank");
+    blank.setAttribute("aria-hidden", "true");
+    summary.append(blank);
   }
   summary.append(el("span", "album__title", album.title));
   const count = (album.songs ?? []).length;

@@ -280,8 +280,9 @@ class TestStoryPage(unittest.TestCase):
             self.assertEqual(re.findall(r'class="mission" id="([a-z0-9-]+)"', text),
                              [a["id"] for a in story["albums"]], "missions are not in album order")
             for album in story["albums"]:
-                for value in (album["title"].removeprefix("AX1: "), album["place"], album["note"],
-                              album["cover"]["src"], album["cover"]["alt"], f'music.html#{album["id"]}',
+                cover = album.get("cover", {})   # a cover and a place line are optional
+                for value in (album["title"].removeprefix("AX1: "), album.get("place", ""), album["note"],
+                              cover.get("src", ""), cover.get("alt", ""), f'music.html#{album["id"]}',
                               f'{len(album["songs"])} songs'):
                     with self.subTest(album=album["id"], value=value):
                         self.assertIn(value, text)

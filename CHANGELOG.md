@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-30
+
+### Added
+
+- Five more AgentX1009 albums, 50 songs: Neon Soul, Star Fall, Siberian Night Fall, Neon Mirage and Lion's Breath. They're on her page, on Music and on the home page, which now show all eight.
+- All eight albums are in the story order I gave: Neon Soul, Star Fall, The Water Kingdom, Siberian Night Fall, Blacksite Shadows, Neon Mirage, Eagle Fire, Lion's Breath.
+- A red star stands in for a cover until the album's art is added.
+
 ## [0.1.1] - 2026-12-30
 
 ### Changed

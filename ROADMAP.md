@@ -11,8 +11,7 @@
 
 ## More of AgentX1009's story
 
-- Star Fall, the album that tells Silent Step, placed first.
-- Lion's Breath near the end of her story, and where Neon Soul fits.
+- Cover art for Neon Soul, Star Fall, Siberian Night Fall, Neon Mirage and Lion's Breath.
 
 ## Later
 

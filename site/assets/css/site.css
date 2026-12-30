@@ -87,6 +87,13 @@ main:focus { outline: none; }
 }
 .button:hover { background: var(--accent-bright); color: var(--bg); }
 
+/* Stands in for an album cover that hasn't been added yet */
+.cover-blank {
+  display: grid; place-items: center; aspect-ratio: 1; container-type: inline-size;
+  background: #0b0a0c; color: #ff4040; border: 1px solid rgb(255 64 64 / 0.35); border-radius: var(--radius);
+}
+.cover-blank::before { content: "\2605"; font: 45cqi/1 var(--sans); }
+
 /* The library: one wide cover per story */
 .story-cover {
   --s-accent: #ff8a2a; --s-accent-2: #ff4040; --s-surface: #0b0a0c; --s-ink: #f4f1ec;
@@ -102,14 +109,16 @@ main:focus { outline: none; }
 .story-cover__go { color: var(--s-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
 @media (max-width: 760px) { .story-cover { grid-template-columns: 1fr; } .story-cover__text { padding: 1.25rem; } }
 
-.album-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.album-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 1.25rem; list-style: none; margin: 0; padding: 0; }
 .album-row a { display: block; color: var(--text); text-decoration: none; }
 .album-row a:hover { color: var(--accent-bright); }
-.album-row img { display: block; width: 100%; height: auto; border-radius: var(--radius); margin-bottom: 0.6rem; }
+.album-row img, .album-row .cover-blank { display: grid; width: 100%; height: auto; margin-bottom: 0.6rem; }
+.album-row img { border-radius: var(--radius); }
+@media (max-width: 860px) { .album-row { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) {
   .album-row { grid-template-columns: 1fr; gap: 0.75rem; }
   .album-row a { display: flex; align-items: center; gap: 1rem; }
-  .album-row img { width: 72px; margin: 0; }
+  .album-row img, .album-row .cover-blank { width: 72px; margin: 0; flex: none; }
 }
 
 /* A story page: its missions in story order */
@@ -126,7 +135,7 @@ main:focus { outline: none; }
 .mission__note { margin: 0 0 1.1rem; max-width: 36rem; font-family: var(--serif); font-size: 1.15rem; }
 .story .button { background: var(--s-accent); color: #05060a; }
 .story .button:hover { background: var(--s-ink); }
-@media (max-width: 640px) { .mission { grid-template-columns: 1fr; gap: 1.1rem; } .mission__cover { max-width: 15rem; } }
+@media (max-width: 640px) { .mission { grid-template-columns: 1fr; gap: 1.1rem; } .mission__cover, .mission .cover-blank { max-width: 15rem; width: 100%; } }
 
 .prose { max-width: 38rem; font-family: var(--serif); font-size: 1.2rem; }
 .prose p { margin: 0 0 1.1rem; }
@@ -312,3 +321,4 @@ main:focus { outline: none; }
 .series__more { margin: 0 0 1.25rem; }
 .series--themed .series__more a { color: var(--s-accent); }
 .album { scroll-margin-top: 1rem; }
+.album__summary .cover-blank { flex: none; width: 48px; }

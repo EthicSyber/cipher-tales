@@ -13,6 +13,103 @@
       },
       "albums": [
         {
+          "id": "neon-soul",
+          "title": "AX1: Neon Soul",
+          "note": "Agent Romanov prepares for the operation at Star Fall, a Dark Order facility for studying alternate dimensions.",
+          "url": "https://suno.com/album/42de22b5-6d18-4538-be6f-334690b31439",
+          "songs": [
+            {
+              "title": "Агент Икс-1009",
+              "url": "https://suno.com/song/6a61ce32-5fed-4122-aebe-b9b9f8b427fa"
+            },
+            {
+              "title": "The Briefing",
+              "url": "https://suno.com/song/ed3cc1f4-955c-453e-b330-7c48288fe5a6"
+            },
+            {
+              "title": "Clearance: Neon Soul",
+              "url": "https://suno.com/song/18d78f2c-3bc0-4a34-b29d-8ca046a7ca36"
+            },
+            {
+              "title": "Кра́сная цитаде́ль (The Red Citadel)",
+              "url": "https://suno.com/song/1785a44d-98e6-4832-95d8-3ceeb04f82a7"
+            },
+            {
+              "title": "Red Star (Theme)",
+              "url": "https://suno.com/song/57274e59-e5c5-4671-b72c-9da15a90bafd"
+            },
+            {
+              "title": "This Deadly Game",
+              "url": "https://suno.com/song/7b6148b4-c833-4f19-b86f-3dc7e846deaa"
+            },
+            {
+              "title": "Locked and Loaded (L&L)",
+              "url": "https://suno.com/song/62efaa6c-3f3f-4b17-8521-1607d83e5858"
+            },
+            {
+              "title": "SES (Shadow Energy Signatures)",
+              "url": "https://suno.com/song/ecd12607-ce94-46cb-9ded-d21a9a1ba296"
+            },
+            {
+              "title": "ICC (Investigate Central Command)",
+              "url": "https://suno.com/song/29262e4b-4814-4618-98e4-76a7b11bf766"
+            },
+            {
+              "title": "Veiled Threats",
+              "url": "https://suno.com/song/fb72df45-fb2a-4059-96b6-40ac4a76691d"
+            }
+          ]
+        },
+        {
+          "id": "star-fall",
+          "title": "AX1: Star Fall",
+          "place": "Her first mission, Silent Step.",
+          "note": "Agent Romanov, ready for her first mission. Will she survive to claim the title AgentX1009?",
+          "url": "https://suno.com/album/a7299bec-7aac-447c-b83d-94e7703105a7",
+          "songs": [
+            {
+              "title": "OP-SS (Silent Step)",
+              "url": "https://suno.com/song/56c102f1-7c2f-4ea4-aede-c387e2f2f0af"
+            },
+            {
+              "title": "разжигать пламя (Fuel the Flame)",
+              "url": "https://suno.com/song/ff56e7a9-6e1e-48ed-b6cd-b0873c418029"
+            },
+            {
+              "title": "Любовь в сердце (Love in the Heart)",
+              "url": "https://suno.com/song/d5c8bdea-29e6-4f83-aa34-74e933fd6e9e"
+            },
+            {
+              "title": "Призывная энтропия (Conscripted Entropy)",
+              "url": "https://suno.com/song/8cfb2be4-629c-4242-bda8-18d09b00cbe2"
+            },
+            {
+              "title": "OP-SD: Сибирские сумерки (Siberian Dusk)",
+              "url": "https://suno.com/song/0fc81b5d-5727-44d8-a119-b29ddec2be85"
+            },
+            {
+              "title": "Отряд скомпрометирован",
+              "url": "https://suno.com/song/23ca9686-228e-44b4-8d2e-c531ef5cc542"
+            },
+            {
+              "title": "Сердцебиение (Heartbeat)",
+              "url": "https://suno.com/song/2637a3da-f462-4369-b0d5-6e0b9c0613b6"
+            },
+            {
+              "title": "Неизвестная миссия (Unknown Mission)",
+              "url": "https://suno.com/song/d772479e-40ff-4ae9-8f1b-4375b9ca5754"
+            },
+            {
+              "title": "Как слышно (Do You Copy?)",
+              "url": "https://suno.com/song/4b9d264d-e51e-4466-a032-9ca56d279a16"
+            },
+            {
+              "title": "Служба в огне (Service in Fire)",
+              "url": "https://suno.com/song/547220de-05d8-4db4-a04a-233a2478f775"
+            }
+          ]
+        },
+        {
           "id": "water-kingdom",
           "title": "AX1: The Water Kingdom",
           "place": "Her second mission, after Silent Step.",
@@ -62,6 +159,155 @@
             {
               "title": "Eliminate the Serpent King",
               "url": "https://suno.com/song/cfbcd48e-8691-4e17-8332-4263cc0a0a61"
+            }
+          ]
+        },
+        {
+          "id": "siberian-night-fall",
+          "title": "AX1: Siberian Night Fall",
+          "note": "AgentX1009 fights the Dark Order at Siberian Night Fall.",
+          "url": "https://suno.com/album/1ef76867-ee75-4bba-8f14-993ed8143c60",
+          "songs": [
+            {
+              "title": "Siberian Night Fall (SNF)",
+              "url": "https://suno.com/song/4ccd0301-a575-4ec8-a091-10a12320c096"
+            },
+            {
+              "title": "Теневой портал",
+              "url": "https://suno.com/song/41f47e98-2be6-4cb1-b5bc-77da283bd496"
+            },
+            {
+              "title": "OP-NS (Neon Shatter)",
+              "url": "https://suno.com/song/72e7f2af-aed7-4504-9b6f-f35be154a180"
+            },
+            {
+              "title": "AX1-Theme (Remix)",
+              "url": "https://suno.com/song/074855cc-37d9-4092-ba0f-9b5d9ee810b9"
+            },
+            {
+              "title": "The Silhouette Mirage",
+              "url": "https://suno.com/song/0526e399-d9a7-4c1a-ac9a-95db7dc807a5"
+            },
+            {
+              "title": "Цитадель Тёмного Ордена (The Dark Order Citadel)",
+              "url": "https://suno.com/song/83e95940-6c48-427f-8b99-2fb97032f494"
+            },
+            {
+              "title": "OP-AF (Atomic Fusion)",
+              "url": "https://suno.com/song/be886399-06c2-4aa4-9c23-c2d78324a141"
+            },
+            {
+              "title": "Red-Star Vengeance (Remix)",
+              "url": "https://suno.com/song/091c1b0e-a1a9-4ee4-b1e8-711b5cc2e3f4"
+            },
+            {
+              "title": "Clearance: Silver Cord",
+              "url": "https://suno.com/song/cf8df84c-90d1-4262-aa61-9b06809ad6d3"
+            },
+            {
+              "title": "OP-TS (Twilight Snow)",
+              "url": "https://suno.com/song/bc6aedc8-7f58-4a79-b9a9-9d8e2cdfa19a"
+            }
+          ]
+        },
+        {
+          "id": "blacksite-shadows",
+          "title": "AX1: Blacksite Shadows",
+          "place": "An investigation into her organization and its work with the Dark Order.",
+          "note": "AgentX1009 uncovers the \"abandoned\" blacksite to investigate the Dark Order's return.",
+          "cover": {
+            "src": "assets/music/blacksite-shadows.jpg",
+            "alt": "AgentX1009 beside a glowing red vial marked \"Experimental Dark Star\" outside a sealed R&D facility door"
+          },
+          "url": "https://suno.com/album/c9e7a7d3-decb-4aa2-8691-be159fcc0c8e",
+          "songs": [
+            {
+              "title": "Dark Elixir",
+              "url": "https://suno.com/song/dfef1228-4005-402c-a47e-42c1b353d7de"
+            },
+            {
+              "title": "OP-V (Операция: Флакон)",
+              "url": "https://suno.com/song/1f1f3509-dda3-4906-a085-939cf17efc97"
+            },
+            {
+              "title": "Протокол активации Шодан (Shodan Activation Protocol)",
+              "url": "https://suno.com/song/bbcfb1b1-a92a-4651-ae1f-10f72271abc4"
+            },
+            {
+              "title": "OP-UC (Операция: Неустойчивый Коктейль)",
+              "url": "https://suno.com/song/1428dcf2-691d-4598-bd1a-a3eeddbcb0c9"
+            },
+            {
+              "title": "Стеклянные Врата",
+              "url": "https://suno.com/song/eab6f278-e8f2-463f-9afd-39f6fa12ee9e"
+            },
+            {
+              "title": "Фантом в пустоте",
+              "url": "https://suno.com/song/64305353-ddd0-4ee2-ab7b-98a90aa1d982"
+            },
+            {
+              "title": "треснувшее стекло",
+              "url": "https://suno.com/song/0ef8db85-f112-4bec-a395-169d1c7d63b8"
+            },
+            {
+              "title": "OP-AL (Abyss Lock)",
+              "url": "https://suno.com/song/693803a3-5c29-4564-8532-37be0c694c05"
+            },
+            {
+              "title": "Призрачный покой",
+              "url": "https://suno.com/song/83224908-bce3-4ef3-8a2f-8fff9ca5672c"
+            },
+            {
+              "title": "OP-ES (Европейские тени)",
+              "url": "https://suno.com/song/5854d8e8-ec7b-4809-bc61-3ff8e0db91be"
+            }
+          ]
+        },
+        {
+          "id": "neon-mirage",
+          "title": "AX1: Neon Mirage",
+          "note": "The Neon Mirage: a place beyond the veil, cities beyond the natural. What will AgentX1009 find?",
+          "url": "https://suno.com/album/b0a2f5a6-da7e-416c-bc2e-aed2e67c70b2",
+          "songs": [
+            {
+              "title": "Neon Mirage",
+              "url": "https://suno.com/song/6ea5a725-d7d0-4ad8-9f2f-8bc62be343c0"
+            },
+            {
+              "title": "Rendezvous",
+              "url": "https://suno.com/song/d9d62d8b-44a9-4338-8871-2754f980767e"
+            },
+            {
+              "title": "OP-FSG (Forbidden Snow Globe)",
+              "url": "https://suno.com/song/79b65505-9544-4166-a100-9cad4da0d215"
+            },
+            {
+              "title": "OP-MW (Midnight Winter)",
+              "url": "https://suno.com/song/755075d9-ac16-4b79-b91b-5308aa9e1626"
+            },
+            {
+              "title": "OP-DSC (Dead Stars Centrifuge)",
+              "url": "https://suno.com/song/2df9f560-b6f4-4ab0-8449-e8bd46f8159e"
+            },
+            {
+              "title": "Moonlight Stroll",
+              "url": "https://suno.com/song/1a269815-3fa1-493c-9988-2b2bae5d3006"
+            },
+            {
+              "title": "Red-Star Revenge",
+              "url": "https://suno.com/song/4aef9a72-4f02-4307-94d1-137f8b53ed66"
+            },
+            {
+              "title": "Time Splitter Echoes",
+              "url": "https://suno.com/song/88822a10-d4a3-4d5b-b89d-0258f244c826"
+            },
+            {
+              "title": "OP-DOA (Den of Ancestors)",
+              "url": "https://suno.com/song/1f99e354-4b7d-4c66-88e8-9eff17103167"
+            },
+            {
+              "title": "OP-FL (Fire Lake)",
+              "url": "https://suno.com/song/29a49b80-e1e6-48cf-8dc1-00c918f88b78"
             }
           ]
         },
@@ -119,55 +365,51 @@
           ]
         },
         {
-          "id": "blacksite-shadows",
-          "title": "AX1: Blacksite Shadows",
-          "place": "After Eagle Fire: an investigation into her organization and its work with the Dark Order.",
-          "note": "AgentX1009 uncovers the \"abandoned\" blacksite to investigate the Dark Order's return.",
-          "cover": {
-            "src": "assets/music/blacksite-shadows.jpg",
-            "alt": "AgentX1009 beside a glowing red vial marked \"Experimental Dark Star\" outside a sealed R&D facility door"
-          },
-          "url": "https://suno.com/album/c9e7a7d3-decb-4aa2-8691-be159fcc0c8e",
+          "id": "lions-breath",
+          "title": "AX1: Lion's Breath",
+          "place": "Near the end of her story.",
+          "note": "This is where AgentX1009 takes her stand: a country from her heritage, where she fights a roaring lion, seeking whom he may devour.",
+          "url": "https://suno.com/album/bfca202e-f1a3-40ae-9744-849b3e9afa40",
           "songs": [
             {
-              "title": "Dark Elixir",
-              "url": "https://suno.com/song/dfef1228-4005-402c-a47e-42c1b353d7de"
+              "title": "נשימת האריה (Lions Breath)",
+              "url": "https://suno.com/song/61e55079-1c77-4728-828f-2916133b4f97"
             },
             {
-              "title": "OP-V (Операция: Флакон)",
-              "url": "https://suno.com/song/1f1f3509-dda3-4906-a085-939cf17efc97"
+              "title": "Теневое Правительство (Shadow Government)",
+              "url": "https://suno.com/song/5bcc8f8d-7f52-4b0f-87cb-88c53561ffb7"
             },
             {
-              "title": "Протокол активации Шодан (Shodan Activation Protocol)",
-              "url": "https://suno.com/song/bbcfb1b1-a92a-4651-ae1f-10f72271abc4"
+              "title": "Цель: Ликвидация реликвариев",
+              "url": "https://suno.com/song/bc9feae3-0766-44bd-9a5f-3872e4c92de4"
             },
             {
-              "title": "OP-UC (Операция: Неустойчивый Коктейль)",
-              "url": "https://suno.com/song/1428dcf2-691d-4598-bd1a-a3eeddbcb0c9"
+              "title": "OP-CRN (Collision Resurgence Nexus)",
+              "url": "https://suno.com/song/1be609f7-fb03-4167-91b7-08825fca0b4c"
             },
             {
-              "title": "Стеклянные Врата",
-              "url": "https://suno.com/song/eab6f278-e8f2-463f-9afd-39f6fa12ee9e"
+              "title": "OP-R (שחרר את השאגה)",
+              "url": "https://suno.com/song/b7f5d6f1-16c4-45fd-8fa0-4202e4d0fea0"
             },
             {
-              "title": "Фантом в пустоте",
-              "url": "https://suno.com/song/64305353-ddd0-4ee2-ab7b-98a90aa1d982"
+              "title": "נצור לפעולה (Locked into Action)",
+              "url": "https://suno.com/song/3dbd1f1b-910a-4bc3-b56b-64e0f936c223"
             },
             {
-              "title": "треснувшее стекло",
-              "url": "https://suno.com/song/0ef8db85-f112-4bec-a395-169d1c7d63b8"
+              "title": "Исследуй тени (Investigate The Shadows)",
+              "url": "https://suno.com/song/0406e2fb-be47-4d66-87b3-118f45472f8e"
             },
             {
-              "title": "OP-AL (Abyss Lock)",
-              "url": "https://suno.com/song/693803a3-5c29-4564-8532-37be0c694c05"
+              "title": "OP-SP (Призрак-Выслеживание)",
+              "url": "https://suno.com/song/fb6ecf0e-fe4c-462e-82ea-53f1835af126"
             },
             {
-              "title": "Призрачный покой",
-              "url": "https://suno.com/song/83224908-bce3-4ef3-8a2f-8fff9ca5672c"
+              "title": "צל - Выслеживание (Shadow - Prowl)",
+              "url": "https://suno.com/song/567cf843-e16d-4850-bc74-2377f40a85e7"
             },
             {
-              "title": "OP-ES (Европейские тени)",
-              "url": "https://suno.com/song/5854d8e8-ec7b-4809-bc61-3ff8e0db91be"
+              "title": "תנשמי (Breathe)",
+              "url": "https://suno.com/song/6a9d6030-739c-499a-84a5-0959afb36c1b"
             }
           ]
         }
