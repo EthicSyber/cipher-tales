@@ -1,4 +1,4 @@
-import "./shell.js?v=0.2.2";
+import "./shell.js?v=0.3.2";
 
 // Plays a story's banner video over the still picture already in the page.
 // The still carries the alt text and is what reduced-motion visitors get (the

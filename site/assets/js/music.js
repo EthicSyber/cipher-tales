@@ -1,4 +1,4 @@
-import "./shell.js?v=0.2.2";
+import "./shell.js?v=0.3.2";
 
 // Builds a player card per song from data/music.json. Each player is a
 // suno.com embed in a frame (the only other origin this site allows, on this
@@ -280,7 +280,7 @@ function seriesSection(series, isFirst, wanted) {
   const section = el("section", "series");
   applySeriesTheme(section, series.theme);
   const title = el("h2", "series__title");
-  if (series.theme) title.append(el("span", "series__mark", "\u2605"));
+  if (series.theme) title.append(el("span", "series__mark", series.mark ?? "\u2605"));
   title.append(document.createTextNode(series.title));
   section.append(title);
   if (series.theme) section.append(el("div", "series__lens"));

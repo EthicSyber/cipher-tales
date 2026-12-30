@@ -2,6 +2,34 @@
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-30
+
+### Changed
+
+- Talon Shell's songs now carry their own credit: built from my own notes and structures, and reworded by me.
+- The Music page's introduction and the README no longer say I wrote every lyric. Each story has its own credit instead.
+
+## [0.3.1] - 2026-12-30
+
+### Added
+
+- Who Talon Shell and the Red Widow are, on Talon Shell's page, from my own description.
+
+### Changed
+
+- Talon Shell's introduction on her page, the home page and Music.
+
+## [0.3.0] - 2026-12-30
+
+### Added
+
+- Talon Shell, the second story, with her own page in DED-HACK's electric blue and red.
+- Her seven albums, 63 songs, on Music and the home page: R.A.E (Remote Access Engagement), C.K.C (Cyber Kill Chain), Spectre Recon, Unseen Eyes, Risk Assessment, Cyber-No. and Mirror Match.
+
+### Changed
+
+- The home page groups the albums by story.
+
 ## [0.2.2] - 2026-12-30
 
 ### Added

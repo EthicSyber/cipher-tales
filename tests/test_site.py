@@ -18,6 +18,7 @@ CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' 
 CURRENT = {
     "index.html": ("./", "page"),
     "agentx1009.html": ("./", "true"),   # inside Stories
+    "talon-shell.html": ("./", "true"),  # inside Stories
     "music.html": ("music.html", "page"),
     "about.html": ("about.html", "page"),
 }
@@ -174,7 +175,7 @@ class TestMusic(unittest.TestCase):
 
     def albums(self):
         for series in self.data["series"]:
-            self.assertLessEqual(set(series), {"title", "note", "page", "theme", "albums"})
+            self.assertLessEqual(set(series), {"title", "note", "page", "mark", "theme", "albums"})
             if "theme" in series:
                 theme = series["theme"]
                 self.assertEqual(set(theme), {"accent", "accent2", "surface", "ink"})
@@ -286,6 +287,18 @@ class TestStoryPage(unittest.TestCase):
                               f'{len(album["songs"])} songs'):
                     with self.subTest(album=album["id"], value=value):
                         self.assertIn(value, text)
+
+    def test_each_story_has_its_look_and_a_cover_at_home(self):
+        css = (SITE / "assets/css/site.css").read_text(encoding="utf-8")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        for story in json.loads((SITE / "data" / "music.json").read_text(encoding="utf-8"))["series"]:
+            slug = story["page"].removesuffix(".html")
+            with self.subTest(story=slug):
+                colours = story["theme"]
+                self.assertIn(f'.theme-{slug} {{ --s-accent: {colours["accent"]}; --s-accent-2: {colours["accent2"]}; '
+                              f'--s-surface: {colours["surface"]}; --s-ink: {colours["ink"]}; }}', css)
+                self.assertIn(f'class="story-cover theme-{slug}" href="{story["page"]}"', home)
+                self.assertIn(f"series--themed theme-{slug}", (SITE / story["page"]).read_text(encoding="utf-8"))
 
     def test_album_links_point_at_albums(self):
         ids = [a["id"] for s in json.loads((SITE / "data" / "music.json").read_text(encoding="utf-8"))["series"]

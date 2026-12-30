@@ -436,6 +436,358 @@
         }
       ],
       "page": "agentx1009.html"
+    },
+    {
+      "title": "Talon Shell",
+      "note": "A leader of DED-HACK who trains blue teams, and a deadly hacker when necessary. Songs built from my own notes and structures, and reworded by me.",
+      "theme": {
+        "accent": "#4fd0f5",
+        "accent2": "#ff5a52",
+        "surface": "#080d16",
+        "ink": "#eaf4fb"
+      },
+      "page": "talon-shell.html",
+      "mark": "☠︎",
+      "albums": [
+        {
+          "id": "rae",
+          "title": "R.A.E",
+          "place": "Remote Access Engagement",
+          "note": "Talon Shell and the rules of engagement.",
+          "cover": {
+            "src": "assets/music/rae.jpg",
+            "alt": "Close-up of Talon Shell looking over reflective glasses, with the red DED-HACK skull and crossbones glitching across her face"
+          },
+          "url": "https://suno.com/album/799d93ca-7dd9-44b4-aeb8-07f4c2566ac7",
+          "songs": [
+            {
+              "title": "Session Hijack",
+              "url": "https://suno.com/song/238aa3d6-e94c-4215-a3aa-0d29df256317"
+            },
+            {
+              "title": "Privilege Escalation",
+              "url": "https://suno.com/song/0a1fc4d5-5ec6-4391-a0c7-2779836cafdf"
+            },
+            {
+              "title": "Remote Access Trojan",
+              "url": "https://suno.com/song/d7366d1b-39be-4c31-9fab-9fb810a0335c"
+            },
+            {
+              "title": "Data Exfiltration",
+              "url": "https://suno.com/song/777b3f7f-8789-4e3f-9d0f-8ade2095234b"
+            },
+            {
+              "title": "Digital Shadows",
+              "url": "https://suno.com/song/88bf5b37-efa3-42a2-aa55-cc5edccda936"
+            },
+            {
+              "title": "Hyper-Text Tunnel",
+              "url": "https://suno.com/song/4752e732-d411-475f-9833-974520f1daf5"
+            },
+            {
+              "title": "Crack The Code",
+              "url": "https://suno.com/song/567b8f04-0e5a-4dfb-b816-bda8e09575db"
+            },
+            {
+              "title": "Dark Web",
+              "url": "https://suno.com/song/e7dd9201-e5f2-4e42-9ca0-37c5c48c9430"
+            },
+            {
+              "title": "Hacker Hustle",
+              "url": "https://suno.com/song/aec219d0-341a-4797-9c40-46985710797b"
+            },
+            {
+              "title": "Anonymous Web-Surfing",
+              "url": "https://suno.com/song/8e2e88b3-1523-4a63-a38d-e428549845d7"
+            }
+          ]
+        },
+        {
+          "id": "ckc",
+          "title": "C.K.C",
+          "place": "Cyber Kill Chain",
+          "note": "Talon Shell displays the art of hacking, from reconnaissance to exploitation.",
+          "cover": {
+            "src": "assets/music/ckc.jpg",
+            "alt": "Close-up of Talon Shell with a headset and red data on her glasses, under a DED-HACK banner"
+          },
+          "url": "https://suno.com/album/3c036344-d3eb-438e-a959-2b53675bd998",
+          "songs": [
+            {
+              "title": "Delivery Stage",
+              "url": "https://suno.com/song/14cccc7a-a439-4466-beb7-4693c296ccc8"
+            },
+            {
+              "title": "OS-Fingerprinting",
+              "url": "https://suno.com/song/c3e3a6a8-6d20-4d58-9690-ade4bee7f2cf"
+            },
+            {
+              "title": "Reconnaissance",
+              "url": "https://suno.com/song/f6d1d7a2-fb46-4b8a-9e41-b6121149940e"
+            },
+            {
+              "title": "C2 Control",
+              "url": "https://suno.com/song/e623f2fb-391b-42e1-a751-9384b1a64a36"
+            },
+            {
+              "title": "Weaponization",
+              "url": "https://suno.com/song/14cb2bfc-2d10-43a8-ae87-23ef14bd2c14"
+            },
+            {
+              "title": "Cyber Kill Chain (CKC)",
+              "url": "https://suno.com/song/f8dea426-442b-4ea1-b8a3-401f16e5fcdb"
+            },
+            {
+              "title": "Exploitation",
+              "url": "https://suno.com/song/a16b3232-dd22-4382-94ad-f0aa15efada9"
+            }
+          ]
+        },
+        {
+          "id": "spectre-recon",
+          "title": "Spectre Recon",
+          "note": "Talon Shell and the operation of Spectre Recon.",
+          "cover": {
+            "src": "assets/music/spectre-recon.jpg",
+            "alt": "Talon Shell works at a glowing blue console in a rainy neon city as helicopters search overhead, under a DED-HACK sign"
+          },
+          "url": "https://suno.com/album/f40df456-7294-45b6-a56c-0d2377a264fd",
+          "songs": [
+            {
+              "title": "Threat Workshop",
+              "url": "https://suno.com/song/44777979-5d2f-4b49-b9d8-81320731fac6"
+            },
+            {
+              "title": "Spectre-Recon",
+              "url": "https://suno.com/song/ddd58573-f037-47ef-9784-5e02011504bb"
+            },
+            {
+              "title": "Web Mirror",
+              "url": "https://suno.com/song/97c3843d-7da6-4a18-aceb-7c6ef46b6b48"
+            },
+            {
+              "title": "Xploit",
+              "url": "https://suno.com/song/d20dbde4-bfd7-48ec-b0fe-1a824f752fc4"
+            },
+            {
+              "title": "Threat Hunting",
+              "url": "https://suno.com/song/de259d63-cf0c-4bab-b008-21de1d8821fd"
+            },
+            {
+              "title": "Cyber Pulse Monitoring",
+              "url": "https://suno.com/song/a2e6634a-1149-4d1a-b7a4-3ba8bd716277"
+            },
+            {
+              "title": "Cyber Odyssey",
+              "url": "https://suno.com/song/5708c459-c6f0-4bfa-a790-9924cd521ecf"
+            },
+            {
+              "title": "Spectral Glitch",
+              "url": "https://suno.com/song/bddc43ae-0b88-4383-ba7e-2516bcc4d745"
+            },
+            {
+              "title": "Cyber Spectrum",
+              "url": "https://suno.com/song/ba6a22ac-444e-47e8-98a8-6d6d2a122a71"
+            },
+            {
+              "title": "Spectre-Logs",
+              "url": "https://suno.com/song/f9e3f9f3-cdeb-4d36-9697-50ffbef00ee0"
+            }
+          ]
+        },
+        {
+          "id": "unseen-eyes",
+          "title": "Unseen Eyes",
+          "note": "Talon Shell looks back over DED-HACK operations, reviewing the Artificial Past and the Unseen Eyes that follow all digital identities.",
+          "cover": {
+            "src": "assets/music/unseen-eyes.jpg",
+            "alt": "Poster reading \"Talon Shell\" and \"DED-HACK\": she sits on a crate typing on a laptop, a black spider with a red mark beside her"
+          },
+          "url": "https://suno.com/album/1aae271b-abbb-4d71-9dcd-139f58383ae7",
+          "songs": [
+            {
+              "title": "Obfuscation",
+              "url": "https://suno.com/song/bb253c89-7269-4dcf-99e5-445bee11a1c2"
+            },
+            {
+              "title": "G#0",
+              "url": "https://suno.com/song/dd657451-01ae-42da-9b3b-24be497b8406"
+            },
+            {
+              "title": "Artificial-Past",
+              "url": "https://suno.com/song/ab8d7d9a-4173-4399-b87a-a19124745514"
+            },
+            {
+              "title": "Zombie Distro",
+              "url": "https://suno.com/song/bdcc060a-455f-46eb-a536-f714c028fb67"
+            },
+            {
+              "title": "Unseen Eyes",
+              "url": "https://suno.com/song/549c818f-a208-42d2-a84c-c63cc4f44150"
+            },
+            {
+              "title": "Threat Landscape",
+              "url": "https://suno.com/song/e1d6aad8-3ba5-4fa0-978f-0114d27529d3"
+            },
+            {
+              "title": "S.C.R.M",
+              "url": "https://suno.com/song/e7dc00a5-9e15-4ed2-95aa-5e3dc45f1940"
+            },
+            {
+              "title": "Matrix@Escape",
+              "url": "https://suno.com/song/88887b89-fb7d-4a0b-ac1f-3b66695abbe1"
+            },
+            {
+              "title": "Code Warriors",
+              "url": "https://suno.com/song/ade6898d-953a-4110-af77-b9c4cf4b88cc"
+            },
+            {
+              "title": "Installation",
+              "url": "https://suno.com/song/aa514764-87d6-4d07-888e-a4e26d1e0896"
+            }
+          ]
+        },
+        {
+          "id": "risk-assessment",
+          "title": "Risk Assessment",
+          "note": "Talon Shell evaluates the use of risk assessments in a world of increasing cyber threats.",
+          "cover": {
+            "src": "assets/music/risk-assessment.jpg",
+            "alt": "Talon Shell in black armor types on a rugged laptop that glows red with the DED-HACK skull and crossbones"
+          },
+          "url": "https://suno.com/album/c9987ff9-26a2-49fc-a8aa-7ec56544b46b",
+          "songs": [
+            {
+              "title": "Reverse Proxy",
+              "url": "https://suno.com/song/20b27f70-8c22-48bc-870a-abb15f38e17b"
+            },
+            {
+              "title": "Fuzzing",
+              "url": "https://suno.com/song/574cc07d-3888-4c92-a8bf-3355fba58bc9"
+            },
+            {
+              "title": "Widow Agent",
+              "url": "https://suno.com/song/cde58802-0498-4a31-8f86-d7d64e8dfd01"
+            },
+            {
+              "title": "Ciphered Whispers",
+              "url": "https://suno.com/song/4cbe76b4-2ef1-4b31-8cd0-6b76cc066cef"
+            },
+            {
+              "title": "System Override",
+              "url": "https://suno.com/song/f4934cf2-78d9-4d25-85a0-5d9d5d91b9a4"
+            },
+            {
+              "title": "Risk Assessment",
+              "url": "https://suno.com/song/8cf56d6c-d697-45f2-b943-09df23cda182"
+            },
+            {
+              "title": "Threat Modeling",
+              "url": "https://suno.com/song/18c7ad93-e795-4201-a1d3-dad77d77beec"
+            },
+            {
+              "title": "Alternate Data Streams (ADS)",
+              "url": "https://suno.com/song/62b65cde-fd93-48e3-9870-938565e9cd2a"
+            },
+            {
+              "title": "Forensic Autopsy",
+              "url": "https://suno.com/song/8eacd451-8670-44ff-97a3-53cabbf79720"
+            },
+            {
+              "title": "Vulnerability Scan",
+              "url": "https://suno.com/song/e5a0e834-7754-4067-a7f7-ff8f3e68d89d"
+            }
+          ]
+        },
+        {
+          "id": "cyber-no",
+          "title": "Cyber-No.",
+          "note": "Talon Shell details her operation, from streams of data and payload packaging to steganalysis for image forensics.",
+          "cover": {
+            "src": "assets/music/cyber-no.jpg",
+            "alt": "Talon Shell holds up a gloved hand to say stop, the red DED-HACK skull and crossbones across her palm"
+          },
+          "url": "https://suno.com/album/cf19aace-66b2-4e1e-a349-bb380f6e8374",
+          "songs": [
+            {
+              "title": "Payload Packaged",
+              "url": "https://suno.com/song/372cc038-f9b2-4312-8144-5c0b04826b14"
+            },
+            {
+              "title": "Data-Streams",
+              "url": "https://suno.com/song/a2434ee9-7829-4911-9cb4-fc3276cdfb59"
+            },
+            {
+              "title": "Cyber-No.",
+              "url": "https://suno.com/song/6684158f-c467-46aa-9633-2edcca29ba8a"
+            },
+            {
+              "title": "Steganalysis",
+              "url": "https://suno.com/song/964caf9e-e2c3-41e7-ae99-90dbe4a44788"
+            },
+            {
+              "title": "Passive Scan",
+              "url": "https://suno.com/song/70922a3e-2c77-4112-8604-5a5619f7816d"
+            },
+            {
+              "title": "Arbitrary Injection",
+              "url": "https://suno.com/song/18bc6e6b-a2de-4057-befe-3cfa2c3a9a97"
+            },
+            {
+              "title": "Defense in Depth",
+              "url": "https://suno.com/song/8eb685f0-31f2-4ee6-a5d2-9ff7231a76f8"
+            }
+          ]
+        },
+        {
+          "id": "mirror-match",
+          "title": "Mirror Match",
+          "note": "An intense, arcade-style fighting match between Talon Shell and her nemesis, the Red Widow.",
+          "cover": {
+            "src": "assets/music/mirror-match.jpg",
+            "alt": "Talon Shell crouches in a fighting stance as sparks fly, a neon spider emblem behind her, above the words \"DED-HACK Mirror Match\""
+          },
+          "url": "https://suno.com/album/51419fd5-d80e-4bcc-951b-e447766f45d4",
+          "songs": [
+            {
+              "title": "Shadow Rats",
+              "url": "https://suno.com/song/3316157e-9413-4ed4-9a46-7f6e827471e7"
+            },
+            {
+              "title": "Red Hourglass",
+              "url": "https://suno.com/song/ec5f3812-8789-443d-aa1b-9a68bde597ed"
+            },
+            {
+              "title": "Overload",
+              "url": "https://suno.com/song/8ddde99d-7517-402a-bc3d-c644086f1b2b"
+            },
+            {
+              "title": "Mirror Match",
+              "url": "https://suno.com/song/7207555a-dbc5-46b8-b8f7-5279e499ae83"
+            },
+            {
+              "title": "System Limits",
+              "url": "https://suno.com/song/a77ee476-7edb-4f50-b3bd-46e06140fdd9"
+            },
+            {
+              "title": "Enter, Hack, Execute!",
+              "url": "https://suno.com/song/507b02e5-3a29-41f9-91cf-89dccba3d6b1"
+            },
+            {
+              "title": "Talons Edge",
+              "url": "https://suno.com/song/648879a7-dbab-4c2c-a7e3-ad7a3cb3a415"
+            },
+            {
+              "title": "DED-Opera",
+              "url": "https://suno.com/song/4256f0de-d410-4224-98c5-edf46b485a1c"
+            },
+            {
+              "title": "Mirrors End",
+              "url": "https://suno.com/song/da23b512-5a35-4374-be51-0e07851005ed"
+            }
+          ]
+        }
+      ]
     }
   ],
   "songs": []
