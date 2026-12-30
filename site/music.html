@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://suno.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111413">
+  <meta name="description" content="Story albums by Coffee-Cipher, with players for every song.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cipher Tales">
+  <meta property="og:title" content="Music · Cipher Tales">
+  <meta property="og:description" content="Story albums by Coffee-Cipher, with players for every song.">
+  <meta property="og:url" content="https://ethicsyber.github.io/cipher-tales/music.html">
+  <meta property="og:image" content="https://ethicsyber.github.io/cipher-tales/assets/music/agentx1009-loop.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Music · Cipher Tales</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css?v=0.1.1">
+  <script type="module" src="assets/js/music.js?v=0.1.1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="./">Cipher Tales</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span>Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+        <li><a href="./">Stories</a></li>
+        <li><a href="music.html" aria-current="page">Music</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="https://ethicsyber.github.io/raven-dove/" rel="noopener">Books</a></li>
+        <li><a href="https://ethicsyber.github.io/cyber-profile/" rel="noopener">Profile</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-head page-head--small">
+      <h1 class="page-head__title">Music</h1>
+      <p class="page-head__lead">Stories I tell through songs. I write the lyrics, and the songs are made on Suno as Coffee-Cipher.</p>
+      <p class="actions"><a class="button" href="https://suno.com/@coffeecipher" rel="noopener">Listen on Suno</a></p>
+    </section>
+
+    <section aria-label="Albums">
+      <div data-songs aria-live="polite">
+        <p class="loading">Loading songs&hellip;</p>
+      </div>
+      <noscript><p class="notice">Turn on JavaScript to see the players, or listen on <a href="https://suno.com/@coffeecipher">Suno</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Christopher Aaron Moore. All rights reserved.</p>
+  </footer>
+</body>
+</html>
