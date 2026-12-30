@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-30
+
+### Added
+
+- Talon Shell's own banner, at the top of her page and on the home page, in place of the four covers.
+
+### Changed
+
+- Her song credit now includes my own writings, and Mirror Match says all of its lyrics were written by me.
+
 ## [0.3.2] - 2026-12-30
 
 ### Changed

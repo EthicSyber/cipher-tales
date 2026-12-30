@@ -439,7 +439,7 @@
     },
     {
       "title": "Talon Shell",
-      "note": "A leader of DED-HACK who trains blue teams, and a deadly hacker when necessary. Songs built from my own notes and structures, and reworded by me.",
+      "note": "A leader of DED-HACK who trains blue teams, and a deadly hacker when necessary. Songs built from my own writings, notes and structures, and reworded by me.",
       "theme": {
         "accent": "#4fd0f5",
         "accent2": "#ff5a52",
@@ -742,7 +742,7 @@
         {
           "id": "mirror-match",
           "title": "Mirror Match",
-          "note": "An intense, arcade-style fighting match between Talon Shell and her nemesis, the Red Widow.",
+          "note": "An intense, arcade-style fighting match between Talon Shell and her nemesis, the Red Widow. All lyrics written by me.",
           "cover": {
             "src": "assets/music/mirror-match.jpg",
             "alt": "Talon Shell crouches in a fighting stance as sparks fly, a neon spider emblem behind her, above the words \"DED-HACK Mirror Match\""
