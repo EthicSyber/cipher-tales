@@ -15,6 +15,7 @@
         {
           "id": "neon-soul",
           "title": "AX1: Neon Soul",
+          "place": "The prelude to Star Fall.",
           "note": "Agent Romanov prepares for the operation at Star Fall, a Dark Order facility for studying alternate dimensions.",
           "url": "https://suno.com/album/42de22b5-6d18-4538-be6f-334690b31439",
           "songs": [
@@ -63,7 +64,7 @@
         {
           "id": "star-fall",
           "title": "AX1: Star Fall",
-          "place": "Her first mission, Silent Step.",
+          "place": "Inside the Star Fall facility, opening with the song Silent Step.",
           "note": "Agent Romanov, ready for her first mission. Will she survive to claim the title AgentX1009?",
           "url": "https://suno.com/album/a7299bec-7aac-447c-b83d-94e7703105a7",
           "songs": [
@@ -112,7 +113,7 @@
         {
           "id": "water-kingdom",
           "title": "AX1: The Water Kingdom",
-          "place": "Her second mission, after Silent Step.",
+          "place": "Her second mission, after Star Fall.",
           "note": "AgentX1009's second mission: destroy the uncovered Leviathan Kingdom to set up a base of operations for Red Star.",
           "cover": {
             "src": "assets/music/water-kingdom.jpg",

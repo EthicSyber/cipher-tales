@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-30
+
+### Changed
+
+- Neon Soul is now labeled as the prelude to Star Fall. Star Fall is labeled as the story of the facility, opening with the song Silent Step. The Water Kingdom now follows "Star Fall", not "Silent Step".
+
 ## [0.2.0] - 2026-12-30
 
 ### Added
