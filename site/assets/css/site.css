@@ -122,6 +122,18 @@ main:focus { outline: none; }
 .cast__name--rival { color: var(--s-accent-2); }
 .cast p { margin: 0 0 0.9rem; max-width: 36rem; font-family: var(--serif); font-size: 1.15rem; }
 @media (max-width: 760px) { .cast { grid-template-columns: 1fr; } }
+.games { margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid color-mix(in srgb, var(--s-accent) 28%, transparent); }
+.games__title { margin: 0 0 0.5rem; font-size: 1.8rem; }
+.games__title--albums { margin-top: 2.5rem; }
+.games__lead { margin: 0 0 1.5rem; color: color-mix(in srgb, var(--s-ink) 70%, transparent); }
+.games__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.game { display: flex; flex-direction: column; align-items: flex-start; }
+.game img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.game__title { margin: 0.9rem 0 0.4rem; font-size: 1.3rem; }
+.game p { flex: 1; margin: 0 0 1rem; font-family: var(--serif); font-size: 1.05rem; }
+.games__links { display: flex; gap: 1.5rem; margin: 1.5rem 0 0; }
+.games__links a { color: var(--s-accent); }
+@media (max-width: 760px) { .games__list { grid-template-columns: 1fr; } }
 .missions { list-style: none; margin: 2rem 0 0; padding: 0; }
 .mission {
   display: grid; grid-template-columns: 15rem 1fr; gap: 1.75rem; align-items: start; padding: 1.75rem 0;

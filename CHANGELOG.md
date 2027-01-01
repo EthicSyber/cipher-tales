@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.4.0] - 2027-01-01
+
+### Added
+
+- My games on Talon Shell's page: Mirror Match, Talon Shell Arcade and Bridge Shooter, each with a Play button that opens it on [Talon Shell Games](https://ethicsyber.github.io/talon-shell-games/), plus a GitHub link.
+
+### Changed
+
+- The Red Widow's ninjas are now spelled "Shadow RATs", as in the games.
+
 ## [0.3.4] - 2026-12-30
 
 ### Changed
